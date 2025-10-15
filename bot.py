@@ -1,4 +1,3 @@
-
 # Hexa Anime v3.0 - Render-ready (python-telegram-bot v20+)
 # BOT TOKEN is embedded directly in this file (user requested). **Do not share this file publicly.**
 
@@ -373,3 +372,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+from keep_alive import keep_alive
+keep_alive()
+
+bot.polling(non_stop=True)
